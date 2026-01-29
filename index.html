@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>テニス奮闘記録</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script defer src="js/script.js" type="text/javascript" charset="utf-8"></script>
+    </head>
+    <body>
+    <div class="container">
+        <div class="card">
+            <h2>テニス奮闘記録</h2>
+            <hr>
+            <form>
+                <p><strong>日付</strong></p>
+                <input type="date" id="daytime">
+                <p><strong>場所</strong></p>
+                <input type="text" id="place" placeholder="例：〇〇テニスコート">
+                <p><strong>良かった事・反省点</strong></p>
+                <input type="text" id="Recordsheet" placeholder="例：球をよく見るなど">
+
+                <button>記録</button>
+            </form>
+        </div>
+        <div class="card">
+                <h2>今までの記録</h2>
+                <hr>
+                <div id="recordList"></div>
+            </div>
+        </div>
+    </body>
+</html>
+
